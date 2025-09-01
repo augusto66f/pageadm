@@ -1,0 +1,257 @@
+/* Importação da fonte Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset CSS mais forte para GitHub Pages */
+* {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    font-family: "Poppins", sans-serif !important;
+}
+
+/* Body com especificidade alta */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+body {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 100vh !important;
+    /* Caminho corrigido - pasta deve estar em minúsculo */
+    background: url('./img/img.jpg') no-repeat center center !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    /* Fallback caso a imagem não carregue */
+    background-color: #1a1a2e !important;
+}
+
+/* Container principal */
+.container {
+    width: 420px !important;
+    max-width: 90vw !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 10px !important;
+    color: #fff !important;
+    padding: 30px 40px !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .2) !important;
+    position: relative !important;
+}
+
+.container h1 {
+    font-size: 30px !important;
+    text-align: center !important;
+    color: #fff !important;
+    margin-bottom: 20px !important;
+}
+
+/* Input Box */
+.input-box {
+    position: relative !important;
+    width: 100% !important;
+    height: 50px !important;
+    margin: 30px 0 !important;
+}
+
+.input-box input {
+    width: 100% !important;
+    height: 100% !important;
+    background-color: transparent !important;
+    border: 2px solid rgba(255, 255, 255, 0.1) !important;
+    outline: none !important;
+    font-size: 16px !important;
+    color: #fff !important;
+    padding: 20px 45px 20px 20px !important;
+    border-radius: 5px !important;
+    transition: all 0.3s ease !important;
+}
+
+.input-box input:focus {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.2) !important;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.input-box i {
+    position: absolute !important;
+    right: 20px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    font-size: 20px !important;
+    color: #fff !important;
+    pointer-events: none !important;
+}
+
+/* Remember & Forgot */
+.remember-forgot {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin: -15px 0 15px !important;
+    font-size: 14px !important;
+}
+
+.remember-forgot label {
+    display: flex !important;
+    align-items: center !important;
+    color: #fff !important;
+    cursor: pointer !important;
+}
+
+.remember-forgot label input {
+    accent-color: #fff !important;
+    margin-right: 5px !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+}
+
+.remember-forgot a {
+    color: #fff !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    font-size: 14px !important;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline !important;
+    color: #ffeb3b !important;
+}
+
+/* Botão login */
+button.login {
+    width: 100% !important;
+    height: 50px !important;
+    padding: 12px 0 !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+    background: rgba(108, 99, 255, 0.2) !important;
+    color: #fff !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    font-family: "Poppins", sans-serif !important;
+}
+
+button.login:hover {
+    background: rgba(108, 99, 255, 0.4) !important;
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.5) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Sistema de Alertas */
+.alert-message {
+    position: absolute !important;
+    top: -80px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: calc(100% - 20px) !important;
+    background: rgba(255, 69, 58, 0.15) !important;
+    border: 2px solid rgba(255, 69, 58, 0.4) !important;
+    border-radius: 10px !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    padding: 15px !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transition: all 0.3s ease !important;
+    z-index: 1000 !important;
+    box-shadow: 0 4px 15px rgba(255, 69, 58, 0.2) !important;
+}
+
+.alert-message.show {
+    opacity: 1 !important;
+    visibility: visible !important;
+    top: -70px !important;
+}
+
+.alert-content {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    color: #fff !important;
+}
+
+.alert-icon {
+    font-size: 20px !important;
+    color: #ff453a !important;
+    margin-right: 10px !important;
+    flex-shrink: 0 !important;
+}
+
+.alert-text {
+    flex: 1 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #fff !important;
+}
+
+.alert-close {
+    background: none !important;
+    border: none !important;
+    color: #fff !important;
+    font-size: 20px !important;
+    cursor: pointer !important;
+    padding: 0 !important;
+    width: 25px !important;
+    height: 25px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    transition: all 0.2s ease !important;
+    flex-shrink: 0 !important;
+}
+
+.alert-close:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Animação de shake */
+.container.shake {
+    animation: shake 0.5s ease-in-out !important;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0) !important; }
+    25% { transform: translateX(-5px) !important; }
+    75% { transform: translateX(5px) !important; }
+}
+
+/* Alerta de sucesso */
+.alert-message.success {
+    background: rgba(52, 199, 89, 0.15) !important;
+    border-color: rgba(52, 199, 89, 0.4) !important;
+    box-shadow: 0 4px 15px rgba(52, 199, 89, 0.2) !important;
+}
+
+.alert-message.success .alert-icon {
+    color: #34c759 !important;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        width: 90vw !important;
+        padding: 20px 25px !important;
+    }
+    
+    .container h1 {
+        font-size: 24px !important;
+    }
+    
+    .input-box {
+        margin: 25px 0 !important;
+    }
+}

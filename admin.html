@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo</title>
+  <link rel="stylesheet" href="admin..css">
+</head>
+<body>
+  <header>
+    <h1>Painel Administrativo</h1>
+  </header>
+
+  <main>
+    <!-- Cards resumo -->
+    <section class="resumo">
+      <div class="card" id="card-faturamento">Faturamento: R$ 0,00</div>
+      <div class="card" id="card-lucro">Lucro: R$ 0,00</div>
+      <div class="card" id="card-pedidos">Pedidos: 0</div>
+      <div class="card" id="card-ticket">Ticket Médio: R$ 0,00</div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filtros">
+      <h2>Filtros de Pedidos</h2>
+      <label for="filtro-data">Data:</label>
+      <input type="date" id="filtro-data">
+
+      <label for="filtro-cliente">Cliente:</label>
+      <input type="text" id="filtro-cliente" placeholder="Nome do cliente">
+
+      <button id="btn-filtrar">Filtrar</button>
+      <button id="btn-carregar-pedidos">Buscar Pedidos</button>
+    </section>
+
+    <!-- Pedidos -->
+    <section class="pedidos">
+      <h2>Lista de Pedidos</h2>
+      <div id="lista-pedidos"></div>
+    </section>
+
+    <!-- Relatórios -->
+    <section class="relatorios">
+      <h2>Relatórios</h2>
+      <canvas id="graficoPedidos"></canvas>
+      <canvas id="graficoProdutos"></canvas>
+      <canvas id="graficoClientes"></canvas>
+    </section>
+
+    <!-- Notificações -->
+    <section class="notificacoes">
+      <h2>Notificações</h2>
+      <div id="lista-notificacoes"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="admin..js"></script>
+</body>
+</html>
